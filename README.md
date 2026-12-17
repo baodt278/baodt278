@@ -22,19 +22,13 @@
   <img alt="Bảng đóng góp 3D" src="profile-3d-contrib/profile-green-animate.svg" />
 </picture>
 
-### 🏆 Kệ cúp
+### 🔥 Chuỗi ngày commit
 
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=baodt278&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Cúp thành tích" />
 
 <img src="https://streak-stats.demolab.com?user=baodt278&theme=tokyonight&hide_border=true&locale=vi" alt="Chuỗi ngày commit" />
 
 </div>
-
-### 📈 Nhịp code
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=baodt278&theme=tokyo-night&hide_border=true&area=true" alt="Biểu đồ hoạt động" width="100%" />
 
 ### 😂 Câu đùa hôm nay
 
